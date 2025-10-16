@@ -1,0 +1,16 @@
+# Keep the Docker build context small
+.github/
+.vscode/
+coverage/
+node_modules/
+tests/
+.env
+.git/
+.gitignore
+.prettier*
+jest*
+eslint.config.js
+.eslintrc.json
+
+# Re-include this one file needed for Basic Auth runs
+!tests/.htpasswd
